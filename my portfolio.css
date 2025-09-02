@@ -1,0 +1,45 @@
+.profile-img{
+    border-radius: 50%;
+}
+.arvo-bold {
+    display: flex; justify-content: center;
+  font-family: "Arvo", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-bottom: 0%;
+}
+.feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: .75rem;
+}
+.work {
+    display: flex;
+    justify-content: center;
+}
+.work {
+  font-family: "Arvo", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.list-group {
+    margin-top: 30px;
+}
+.d-flex {
+    margin-top: 30px;
+}
+.header {
+    
+}
+.introduction {
+   
+}
+.footer {
+    
+}
+.body {
+    
+}
+.award {
+    margin-bottom: 0;
+}
